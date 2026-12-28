@@ -12,8 +12,8 @@ st.title("Loan Status Prediction Project")
 st.subheader("By Vishal Surwase")
 
 # Load the pipeline (data cleaning, preprocessing) and model
-pre = joblib.load("pre.joblib")
-model = joblib.load("model_random.joblib")
+pre = joblib.load("EnsemblePipeline.joblib")
+model = joblib.load("Ensemble_XG_BoostModel.joblib")
 
 # Create Input boxes that takes input from the user 
 Age = st.number_input("Age",min_value=18,step=1)
