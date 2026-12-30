@@ -1,9 +1,15 @@
+from pathlib import Path
+
 import streamlit as st
 import joblib
 import pandas as pd
 
 # set the tab title
 st.set_page_config("Deployment Project")
+
+# Load the custom styling. Streamlit does not pick up static/style.css by itself
+css = (Path(__file__).parent / "static" / "style.css").read_text(encoding="utf-8")
+st.markdown(f"<style>{css}</style>", unsafe_allow_html=True)
 
 # Set the page title
 st.title("Loan Status Prediction Project")
